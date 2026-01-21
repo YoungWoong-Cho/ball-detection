@@ -1,0 +1,9 @@
+aioquic
+aiortc
+aiohttp
+
+numpy
+Pillow
+
+pytest
+pytest-asyncio
